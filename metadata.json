@@ -1,0 +1,6 @@
+{
+  "name": "GCT Smart Scientific Calculator",
+  "description": "All-in-one offline scientific calculator, math solver, graph plotter, formula library, unit converter, and physics, chemistry, and DAE electrical engineering suite with optional high-thinking AI math tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
